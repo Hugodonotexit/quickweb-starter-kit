@@ -1,0 +1,9 @@
+:root { color-scheme: light dark; font: 14px/1.5 system-ui, sans-serif; }
+body { margin: 16px; }
+.popup { width: 200px; }
+p { margin: 0; }
+#words { font-size: 20px; font-weight: 600; }
+button, input { font: inherit; padding: 4px 10px; }
+button { margin-top: 12px; }
+label { display: block; margin-bottom: 4px; }
+#said { margin-top: 8px; min-height: 1.5em; }

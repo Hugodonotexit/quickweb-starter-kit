@@ -1,0 +1,5 @@
+{
+  "developer": "hugowong",
+  "category": "Developer tools",
+  "about": "The button in the toolbar shows how many words a page has and how long it takes to read. To count only a part, select it, right-click and choose Count words.\n\nIt is also an example for developers: a toolbar button, a right-click command and a setting, in a few short files to copy. It reads a page only when you press its button, and uses no internet."
+}
