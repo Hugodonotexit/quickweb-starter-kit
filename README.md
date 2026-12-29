@@ -1,37 +1,26 @@
 # Starter kit for QuickWeb
 
-A small extension for [QuickWeb](https://github.com/Hugodonotexit/QuickWeb), and an example to copy for your own. It has one of each:
+A small extension for [QuickWeb](https://github.com/Hugodonotexit/QuickWeb), and an example to copy for your own. It adds one
+of each kind:
 
-- **A toolbar button** that shows how many words the page has, and how long it takes to read
-- **A right-click command**, "Count words", for selected text
-- **A setting**: how fast you read
+- **Words on this page**, a toolbar button that also says how long the page takes to read
+- **Count words** in the right-click menu, for selected text
+- **Words you read in a minute**, a setting
 
-It reads a page only when you press its button, and doesn't use the internet. There is nothing to build.
+It only reads: it looks at a page when you press its button, changes nothing on it, and does not use the internet.
 
-## Try it
+## Install
 
-1. Download this repository and unpack it.
-2. Open `chrome://extensions` in QuickWeb and turn on **Developer mode**.
-3. Press **Load unpacked** and choose the folder.
-
-After a change, press the round arrow on the extension's card.
+Download this repository and unpack it. Open `chrome://extensions` in QuickWeb, turn on **Developer mode**, press
+**Load unpacked** and choose the folder.
 
 ## Make your own
 
-1. Copy this repository. In `manifest.json`, change `name` and `description`, and draw your own `icons`.
-2. In `quickweb.json`, put the name of your Zetalon account as `developer`, and change `category` and `about`.
-3. Take out what you don't need, also from `permissions`: people see what an extension asks for.
-4. Push it to a public GitHub repository and send its link at [dev.zetalon.com](https://dev.zetalon.com/), to have it in the [extension store](https://quickweb.zetalon.com/store/).
+1. Copy this repository and change `name` and `description` in `manifest.json`, `developer` (your Zetalon account), `category`
+   and `about` in `quickweb.json`, and the pictures in `icons`. Take out the parts and `permissions` you don't need.
+2. Try it with **Load unpacked**. After a change, press the round arrow on its card in `chrome://extensions`.
+3. Push it to GitHub, and send its link at [dev.zetalon.com](https://dev.zetalon.com/) to have it in the
+   [extension store](https://quickweb.zetalon.com/store/).
 
-For a new version, raise `version` in `manifest.json`. The store looks for new versions once a day.
-
-| File | What it does |
-| --- | --- |
-| `manifest.json` | Says what the extension is, and what it may do |
-| `quickweb.json` | Only for the store: whose it is, and its page there |
-| `popup.html`, `popup.js` | The toolbar button |
-| `background.js` | The right-click command |
-| `options.html`, `options.js` | The setting |
-| `words.js`, `style.css` | Shared by the others |
-
-What the store needs is in [its guide](https://dev.zetalon.com/how/quickweb). Everything an extension can do is in [Chrome's documentation](https://developer.chrome.com/docs/extensions/reference/api), which mostly applies to QuickWeb too.
+Everything the store needs is in [Publish an extension for QuickWeb](https://dev.zetalon.com/how/quickweb), and everything an
+extension can do is in [Chrome's documentation](https://developer.chrome.com/docs/extensions/reference/api).
